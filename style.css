@@ -1,1 +1,35 @@
-css
+body {
+  background: linear-gradient(135deg, #1e1e1e, #2c3e50);
+  color: #f0f0f0;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 25px;
+  color: #e74c3c;
+  text-shadow: 2px 2px #000;
+}
+
+p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin: 20px 0;
+  color: #ecf0f1;
+}
+
+
+img {
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  margin: 20px 0;
+}
+
+a {
+  color: #1abc9c;
+  text-decoration: none;
+  font-weight: bold;
+}css
